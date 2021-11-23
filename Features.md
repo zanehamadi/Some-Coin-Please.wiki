@@ -3,7 +3,6 @@
 - Users can follow/invest in products
 - Users can see followed/invested products on homepage
 - Users can see activity of all followed/invested products on homepage
-- Users can add credit card to purchase coin (used to invest in products)
 
 ## Product Posts
 Entrepreneurs can create posts that showcases:
@@ -18,4 +17,11 @@ Entrepreneurs can create posts that showcases:
 Users can:
 - Search for specific product
 - Results page with summary about products that are clickable(redirects to product page)
+
+## Investing/Following
+- Users can add credit card to purchase coin (used to invest in products)
+- Users can follow a product
+    - Invested products will be automatically followed by user
+
+
  
