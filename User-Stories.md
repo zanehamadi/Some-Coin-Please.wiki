@@ -1,7 +1,7 @@
 # List of User Stories for each feature
 ## Users
-### Account Registeration
-- As an unauthorized and unauthenticated user, I would like to signup for an account with a registeration form.
+### Account Registration
+- As an unauthorized and unauthenticated user, I would like to signup for an account with a registration form.
     - When I am on the `/register` page:
         - I can enter my email, username, password(twice) on a properly formatted and clean form.
         - The form repopulates (besides my password) when I incorrectly input data.
@@ -17,7 +17,7 @@
             - I would like to website to inform me on which forms had validation errors
             - I would like the form to repopulate my username
 ### Demo
-- As an unathorize and unauthenticated user, I would like there to to be a 'Demo' button that allows me to visit the site as a guest without signing/logging in. 
+- As an unauthorized and unauthenticated user, I would like there to to be a 'Demo' button that allows me to visit the site as a guest without signing/logging in. 
     - When I click on 'Demo' button, I am redirected to the home page and allowed to access the page as a normal user.
     - When I am logged in as a Demo user, I have access to all website functionalities besides being able to add a payment method.
 
@@ -30,7 +30,7 @@
     - so I can invest in products
 
 ### Investments/Follow
-- As an authenticated user, I woud like to be able to follow a product I am interested in
+- As an authenticated user, I would like to be able to follow a product I am interested in
     - That I can unfollow as well
 - As an authenticated user, I would like to be able to see updates on the products I invested in/followed on my homepage
 - As an authenticated and authorized user, I would like to see all the products I have invested in/followed
@@ -42,8 +42,8 @@
     - a description
     - a short summary of the product
     - a tier reward system
-- As an authenticated and authorized user, I woud like to be able to edit my post.
-- As an authenticated and authorized user, I woud like to be able to delete my post
+- As an authenticated and authorized user, I would like to be able to edit my post.
+- As an authenticated and authorized user, I would like to be able to delete my post
 ### Product Updates
 - As an authenticated and authorized user, I would like to add updates on my post that:
     - contain a title
