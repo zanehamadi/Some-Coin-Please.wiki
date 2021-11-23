@@ -11,7 +11,9 @@ Entrepreneurs can create posts that showcases:
 - An 'Updates' tab that details the updates/progress they have made on said product
 - Current funding the product has
 - Number of investors in the product
+- A short summary about the product
 
 ## Search
 Users can:
 - Search for specific product
+- Results page with summary about product
