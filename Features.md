@@ -1,5 +1,8 @@
 ## User Functionalities
-- Users can create 
+- Users can create accounts with proper error handling/verification
+- Users can follow/invest in products
+- Users can see  followed/invested products on homepage
+- Users can see activity of all followed/invested products on homepage
 
 
 ## Product Posts
@@ -9,3 +12,6 @@ Entrepreneurs can create posts that showcases:
 - Current funding the product has
 - Number of investors in the product
 
+## Search
+Users can:
+- Search for specific product
