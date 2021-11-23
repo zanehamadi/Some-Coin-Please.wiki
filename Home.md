@@ -2,8 +2,7 @@
 
 Some Coin Please (SCP) is a web application that allows users to discover interesting and new products to invest their coin into. Users can purchase coin through the market place, and keep updated on all their investments. 
 
-## Features List
-
+## [Features]()
 ## User Stories
 
 ## Database Schema
