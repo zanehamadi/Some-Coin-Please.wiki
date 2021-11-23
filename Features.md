@@ -16,4 +16,4 @@ Entrepreneurs can create posts that showcases:
 ## Search
 Users can:
 - Search for specific product
-- Results page with summary about product
+- Results page with summary about products that are clickable(redirects to product page)
