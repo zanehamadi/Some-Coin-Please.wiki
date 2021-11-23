@@ -1,11 +1,12 @@
 ## User Functionalities
 - Users can create accounts with proper error handling/verification
 - Users can follow/invest in products
+- Users can unfollow a product
 - Users can see followed/invested products on homepage
 - Users can see activity of all followed/invested products on homepage
 
 ## Product Posts
-Entrepreneurs can create posts that showcases:
+Entrepreneurs can create/delete/edit posts that showcases:
 - An 'About' tab that detail their product
 - An 'Updates' tab that details the updates/progress they have made on said product
 - Current funding the product has
