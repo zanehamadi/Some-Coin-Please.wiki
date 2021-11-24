@@ -1,5 +1,6 @@
 Relatively simple and clean.
 
 ## User endpoints 
-### All users
-### /users
+
+### /users - All users
+### /users/:userId - Specific User
