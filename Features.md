@@ -5,8 +5,8 @@
 - Users can see followed/invested products on homepage
 - Users can see activity of all followed/invested products on homepage
 
-## Product Posts
-Entrepreneurs can create/delete/edit posts that showcases:
+## Product
+Entrepreneurs can create/delete/edit posts regarding a product that showcases:
 - An 'About' tab that detail their product
 - An 'Updates' tab that details the updates/progress they have made on said product
 - Current funding the product has
