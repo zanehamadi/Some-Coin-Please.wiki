@@ -34,7 +34,7 @@
     - That I can unfollow as well
 
 
-## Product Posts
+## Products
 - As an authenticated user, I would like to be able to create a post that has:
     - a title input
     - a description
