@@ -2,7 +2,7 @@
 ## Users
 ### Account Registration
 - As an unauthorized and unauthenticated user, I would like to signup for an account with a registration form.
-    - When I am on the register page:
+    - When I am on the register modal:
         - I can enter my email, username, password(twice) on a properly formatted and clean form.
         - The form repopulates (besides my password) when I incorrectly input data.
 - When I create an account, the website automatically logs me in
@@ -10,7 +10,7 @@
     - And redirects me to the home page `/`.
 ### Account Login
 - As a registered and unauthorized user, I would like to login to the website via a log-in form
-    - When I am on the login page:
+    - When I am on the login modal:
         - I can interact with a well formatted form to login to my account that handles validation
         - to be redirected to the homepage once successfully logged in
         - When I enter improper data:
