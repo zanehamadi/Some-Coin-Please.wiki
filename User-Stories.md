@@ -60,5 +60,9 @@
 - As an authenticated user, I would like to be able to see updates on the products I invested in/followed on the homepage
 - As an authenticated and authorized user, I would like to see all the products I have invested in/followed under a tab on the homepage
 
+## About Us
+- As an authenticated user, I would like to be able to click on an easy to navigate 'About Us' button
+    - to read on what the webpage is about
+
 
 
