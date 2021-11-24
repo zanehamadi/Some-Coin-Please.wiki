@@ -64,9 +64,16 @@
 - As an authenticated user, I would like to be able to click on an easy to navigate 'About Us' button
     - to read on what the webpage is about
 
+## Navigation Bar
+- As a user, I would like there to be a navigation bar so I can quickly navigate through the website
+
+## Footer
+- As a user, I would like there to be a footer so I can see who created the website
+
 ## 404
 - As a user, I would like to be met with a 404 page when I enter the wrong URL
     - so I can easily navigate back to the home/splash screen.
+
 
 
 
