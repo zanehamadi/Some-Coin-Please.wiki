@@ -6,8 +6,11 @@ Relatively simple and clean.
 ### /users/:userId - Specific User
 
 
-## Product Post Endpoints
+## Product Endpoints
 
 ### /products - All products
 ### /products/:productId - Specific product
 
+## Update Endpoints
+### /updates - All updates
+### /updates/:updateId - Specific update
