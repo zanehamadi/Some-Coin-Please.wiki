@@ -5,5 +5,6 @@ Some Coin Please (SCP) is a web application that allows users to discover intere
 ## [Features](https://github.com/zanehamadi/Some-Coin-Please/wiki/Features)
 ## [User Stories](https://github.com/zanehamadi/Some-Coin-Please/wiki/User-Stories)
 ## [Database Schema](https://github.com/zanehamadi/Some-Coin-Please/wiki/Data-Base-Schema)
+## [Wireframes](https://github.com/zanehamadi/Some-Coin-Please/wiki/Wireframes)
 
 
