@@ -14,3 +14,7 @@ Details about specific product
 ### /aboutus
 
 About us page, informing users about what website is used for
+
+### /purchase
+
+Where to purchase coin.
