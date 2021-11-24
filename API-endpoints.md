@@ -1,16 +1,17 @@
 Relatively simple and clean.
 
-## User endpoints 
+# User endpoints 
 
 ### /users - All users
 ### /users/:userId - Specific User
 
 
-## Product Endpoints
+# Product Endpoints
 
 ### /products - All products
 ### /products/:productId - Specific product
 
-## Update Endpoints
+# Update Endpoints
+
 ### /updates - All updates
 ### /updates/:updateId - Specific update
