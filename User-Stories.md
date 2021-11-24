@@ -10,7 +10,7 @@
     - And redirects me to the home page `/`.
 ### Account Login
 - As a registered and unauthorized user, I would like to login to the website via a log-in form
-    - When I am on the `/login` page:
+    - When I am on the login page:
         - I can interact with a well formatted form to login to my account that handles validation
         - to be redirected to the homepage once successfully logged in
         - When I enter improper data:
