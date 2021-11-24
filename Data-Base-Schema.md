@@ -1,1 +1,1 @@
-!(Some Coin, Please DB schema)[https://i.imgur.com/hRmoB99.png]
+![Some Coin, Please DB schema](https://i.imgur.com/hRmoB99.png)
