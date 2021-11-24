@@ -1,5 +1,6 @@
 ## User Functionalities
 - Users can create accounts with proper error handling/verification
+- Users can upload image as a profile picture
 - Users can follow/invest in products
 - Users can unfollow a product
 - Users can see followed/invested products on homepage
