@@ -4,3 +4,10 @@ Relatively simple and clean.
 
 ### /users - All users
 ### /users/:userId - Specific User
+
+
+## Product Post Endpoints
+
+### /products - All products
+### /products/:productId - Specific product
+
