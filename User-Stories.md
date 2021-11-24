@@ -40,6 +40,8 @@
     - a description
     - a short summary of the product
     - a tier reward system
+    - an image for the product
+    - a video showcasing the product
 - As an authenticated and authorized user, I would like to be able to edit my post.
 - As an authenticated and authorized user, I would like to be able to delete my post
 ### Product Updates
