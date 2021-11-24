@@ -2,7 +2,7 @@
 ## Users
 ### Account Registration
 - As an unauthorized and unauthenticated user, I would like to signup for an account with a registration form.
-    - When I am on the `/register` page:
+    - When I am on the register page:
         - I can enter my email, username, password(twice) on a properly formatted and clean form.
         - The form repopulates (besides my password) when I incorrectly input data.
 - When I create an account, the website automatically logs me in
