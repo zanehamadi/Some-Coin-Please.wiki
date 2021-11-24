@@ -32,8 +32,6 @@
 ### Investments/Follow
 - As an authenticated user, I would like to be able to follow a product I am interested in
     - That I can unfollow as well
-- As an authenticated user, I would like to be able to see updates on the products I invested in/followed on my homepage
-- As an authenticated and authorized user, I would like to see all the products I have invested in/followed
 
 
 ## Product Posts
@@ -54,4 +52,13 @@
 ## Search
 - As any user, I would like to be able to search for products via input and filters
 - Be redirected to a results page that showcases all results, with the title and a short summary of the product
+
+## Splash Page
+- As any user, I would like to see a splash page that informs me about the website
+
+## Home Page
+- As an authenticated user, I would like to be able to see updates on the products I invested in/followed on the homepage
+- As an authenticated and authorized user, I would like to see all the products I have invested in/followed under a tab on the homepage
+
+
 
